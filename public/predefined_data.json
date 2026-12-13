@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-11-25T01:49:46.800Z",
+  "revision": "2026-12-13T02:21:07.435Z",
   "famousPlayers": [
     {
       "id": "22774",
@@ -1067,8 +1067,8 @@
   ],
   "predefinedPlayerStats": {
     "22774": {
-      "careerAppearances": 1351,
-      "careerGoals": 988,
+      "careerAppearances": 1349,
+      "careerGoals": 989,
       "careerAssists": 261,
       "careerStats": [
         {
@@ -1088,9 +1088,9 @@
         {
           "season": "2023–Present",
           "team": "Al-Nassr FC",
-          "appearances": 167,
-          "goals": 140,
-          "assists": 23
+          "appearances": 166,
+          "goals": 142,
+          "assists": 26
         },
         {
           "season": "2002–2003",
@@ -1118,7 +1118,7 @@
         "statsSeason": "2026-27",
         "statsLeague": "Saudi Pro League",
         "statsTeam": "Al-Nassr",
-        "goals": 7,
+        "goals": 11,
         "goalsPer90": 0.74,
         "shots": 3.6,
         "shotsOnTarget": 1.6,
